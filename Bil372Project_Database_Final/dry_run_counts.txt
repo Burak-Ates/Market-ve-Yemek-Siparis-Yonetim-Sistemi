@@ -1,0 +1,21 @@
+Customer                   30,000
+Address                    30,000
+Warehouse                      20
+MarketCategory                 20
+MarketProduct               5,000
+Inventory                 100,000
+Restaurant                    500
+FoodCategory                   20
+FoodItem                   20,000
+Courier                     2,000
+Cart                        1,000
+CartItem                    1,000
+Campaign                        5
+Orders                    300,000
+OrderItem                 750,000
+Payment                   330,000
+OrderStatusHistory      1,695,000
+Delivery                  270,000
+OrderCampaign              60,000
+Review                     80,000
+TOTAL 3674565 DRY RUN ONLY

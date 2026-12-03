@@ -1,0 +1,23 @@
+STATIC AND OFFLINE VALIDATION ONLY — no MySQL server available.
+01_database_setup.sql: 20 unchanged object names and order.
+02_business_rules.sql: 34 unchanged object names and order.
+03_reporting_views.sql: 20 unchanged object names and order.
+04_transaction_operations.sql: 28 unchanged object names and order.
+28 core procedure parameter signatures identical.
+01_database_setup.sql: balanced parentheses and delimiter checks.
+02_business_rules.sql: balanced parentheses and delimiter checks.
+03_reporting_views.sql: balanced parentheses and delimiter checks.
+04_transaction_operations.sql: balanced parentheses and delimiter checks.
+05_access_control.sql: balanced parentheses and delimiter checks.
+06_scheduled_operations.sql: balanced parentheses and delimiter checks.
+07_performance_indexes.sql: balanced parentheses and delimiter checks.
+08_performance_analysis.sql: balanced parentheses and delimiter checks.
+09_database_tests.sql: balanced parentheses and delimiter checks.
+10_analytical_queries.sql: balanced parentheses and delimiter checks.
+12_integrity_audit.sql: balanced parentheses and delimiter checks.
+14_prepare_test_schema.py: Python AST parsed.
+11_bulk_data_generator.py: Python AST parsed.
+Access-control file: 3 roles, 30 additional procedures (incl. private identity resolver).
+Integration tests defined: 22 (not executed on MySQL).
+Full generator dry run: 3,674,565 synthetic records generated in batches in memory, no DB insertion.
+SQL execution, privilege enforcement, concurrency, audit queries and EXPLAIN measurements remain unverified on MySQL.
